@@ -1,0 +1,27 @@
+# Lazarus/FPC build output
+lib/
+backup/
+__history/
+__recovery/
+*.compiled
+*.o
+*.ppu
+*.or
+*.lps
+*.identcache
+*.dproj.local
+Win32/
+ShoulderSim/project1
+ShoulderSim/project1.exe
+# LaTeX build
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+
+# Executor workspace
+.superpowers/
+.fuse_hidden*
